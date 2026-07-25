@@ -6,7 +6,7 @@ Please feel free to contact Ao Wang (awang@stumail.ysu.edu.cn), if you have any 
 
 M2FSAG borrows partially from ML-TSK FS [2] and ML-HDTSK FS [3], if you find useful please consider citing below refernces.
 
-[1] G. Du, A. Wang, H. Wu, P. Lu, J. Long, H. Wu， and J. Zhang. Missing multi-label learning with TSK fuzzy system and adaptive graph. IEEE Transactions on Fuzzy Systems, 2026, Accepted.  
+[1] G. Du, A. Wang, H. Wu, P. Lu, J. Long, H. Wu， and J. Zhang. Missing multi-label learning with TSK fuzzy system and adaptive graph. IEEE Transactions on Fuzzy Systems, 2026, Early Access, DOI: 10.1109/TFUZZ.2026.3716853.  
 
 [2] Q. Lou, Z. Deng, Z. Xiao, K.-S. Choi, and S. Wang. Multilabel TakagiSugeno-Kang fuzzy system. IEEE Transactions on Fuzzy Systems,2022,30(9):3410–3425.
 
